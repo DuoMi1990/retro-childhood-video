@@ -57,4 +57,4 @@ retro-childhood-video/
 
 [MIT](./LICENSE) —— 你可以自由使用、修改、商用、分发，只需保留版权声明。
 
-Copyright (c) 2026 __GITHUB_USERNAME__
+Copyright (c) 2026 DuoMi1990
